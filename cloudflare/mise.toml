@@ -6,14 +6,14 @@ vite-plus = "https://github.com/markmals/mise-vite-plus"
 use_git_credentials = true
 
 [tools]
-markdownlint-cli2 = "latest"
-node = "latest"
-"npm:cf" = "latest"
-"npm:wrangler" = "latest"
-shellcheck = "latest"
-terraform = "latest"
-tflint = "latest"
-vite-plus = "latest"
+markdownlint-cli2 = "0.25.0"
+node = "26.15.1"
+"npm:cf" = "1.3.0"
+"npm:wrangler" = "4.176.2"
+shellcheck = "0.12.0"
+terraform = "1.17.3"
+tflint = "0.66.0"
+vite-plus = "1.12.0"
 
 [settings]
 minimum_release_age = "7d"
