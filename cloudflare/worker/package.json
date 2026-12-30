@@ -14,7 +14,7 @@
     "@cloudflare/workers-types": "^5.20261124.1",
     "@types/node": "^26.6.6",
     "esbuild": "^0.28.2",
-    "vite-plus": "1.8.0"
+    "vite-plus": "1.11.1"
   },
   "devEngines": {
     "packageManager": {
