@@ -204,7 +204,7 @@ class GHCRBadgeGenerator:
         """
         try:
             latest_tag = self.filter_tags(package_owner, package_name)[-1]
-        except InvalidTagListError:
+        except (InvalidTagListError, IndexError):
             return self.get_invalid_badge(label)
         badge_value = str(latest_tag)
         badge = Badge(
